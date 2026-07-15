@@ -1,0 +1,6 @@
+{
+  "name": "عين مصر الإخبارية",
+  "description": "عين مصر الإخبارية (Ain Misr News) - تطبيق إخباري متميز يوفر تغطية شاملة وعاجلة للأخبار السياسية، الاقتصادية، والرياضية على مدار الساعة بتصميم فاخر وتجربة فريدة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
